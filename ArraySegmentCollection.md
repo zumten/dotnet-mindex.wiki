@@ -6,7 +6,7 @@ public class ArraySegmentCollection<TRow>
     // Properties
     public ArraySegment<TRow>[] Segments { get; }
     public bool IsSearchable { get; }
-    public int TotalCount => ArrayUtilities<TRow>.TotalCount(Segments);
+    public int TotalCount { get; }
 
     // Constructors
     public ArraySegmentCollection(TRow[] items);
@@ -20,7 +20,7 @@ public class ArraySegmentCollection<TRow>
 }
 ```
 
-The concept is to build an array of elements sorted for specific needs and then reduce the result set multiple times using the *same order of criterias*.
+The concept is to build an array of elements sorted for specific needs and then reduce the result set multiple times using the **same order of criterias**.
 
 ```csharp
 Import[] sortedImports = listOfImports
