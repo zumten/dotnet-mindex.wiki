@@ -39,7 +39,7 @@ DateTime fromDate = new DateTime(2015, 5, 1);
 DateTime toDate = new DateTime(2015, 5, 14);
 
 // Applying filters
-Import[] filteredImports = new ArraySegmentCollection<Import>(sortedImports)
+Import[] filteredImports = new BinarySearchTable<Import>(sortedImports)
     .ReduceByValues(i => i.Origin, origins)
     .ReduceByValues(i => i.ImportState, importStates)
     .ReduceByValues(i => i.QuantityType, quantityTypes)
